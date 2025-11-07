@@ -1,0 +1,5 @@
+# build with vs first in release mode
+# windeployqt.exe --dir OutPack out/build/x64-Release/FreeQml.exe
+# copy "out/build/x64-Release/qml" "OutPack/qml"
+windeployqt6.exe  --dir OutPack --qmldir out/build/x64-Release/qml out/build/x64-Release/FreeQml.exe
+copy "out\build\x64-Release\FreeQml.exe" "OutPack"

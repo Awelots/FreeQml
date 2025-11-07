@@ -1,0 +1,10 @@
+build/
+out/
+.vs/
+Out*/
+FreeQml*/
+*.user
+# *.zip
+qml1/
+qml2/
+*.user
